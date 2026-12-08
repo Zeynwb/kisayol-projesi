@@ -1,0 +1,20 @@
+# Veri (Kaggle lisansı nedeniyle depoya konmaz)
+data/raw/*
+!data/raw/.gitkeep
+
+# Model dosyaları (büyük)
+*.joblib
+*.pt
+*.bin
+*.safetensors
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ortam ve sistem
+.env
+.venv/
+.DS_Store
+Thumbs.db

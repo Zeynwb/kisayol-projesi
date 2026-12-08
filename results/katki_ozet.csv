@@ -1,0 +1,5 @@
+,n,n,acc,acc,f1,f1,yalniz_QA_parcasi_ayni_tahmin,yalniz_QA_parcasi_ayni_tahmin,yalniz_E_parcasi_ayni_tahmin,yalniz_E_parcasi_ayni_tahmin,karar_payinda_E_orani_medyan,karar_payinda_E_orani_medyan,E_payi_QA_payindan_buyuk,E_payi_QA_payindan_buyuk
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+alt_kume,,,,,,,,,,,,,,
+Belirsiz alt küme,295.333,21.595,0.855,0.028,0.748,0.096,0.548,0.049,0.641,0.028,0.864,0.025,0.735,0.029
+Tüm test,1915.0,0.0,0.945,0.004,0.915,0.005,0.801,0.029,0.586,0.013,0.512,0.012,0.507,0.009

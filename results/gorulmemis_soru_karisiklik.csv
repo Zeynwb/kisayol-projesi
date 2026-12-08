@@ -1,0 +1,109 @@
+﻿soru,girdi,gercek,tahmin,n
+31772,Yalnızca soru,Incomplete,Incomplete,1304
+31772,Yalnızca soru,Incomplete,Irrelevant,0
+31772,Yalnızca soru,Incomplete,WNB,0
+31772,Yalnızca soru,Irrelevant,Incomplete,0
+31772,Yalnızca soru,Irrelevant,Irrelevant,0
+31772,Yalnızca soru,Irrelevant,WNB,0
+31772,Yalnızca soru,WNB,Incomplete,249
+31772,Yalnızca soru,WNB,Irrelevant,0
+31772,Yalnızca soru,WNB,WNB,0
+31772,Soru + şık,Incomplete,Incomplete,0
+31772,Soru + şık,Incomplete,Irrelevant,1304
+31772,Soru + şık,Incomplete,WNB,0
+31772,Soru + şık,Irrelevant,Incomplete,0
+31772,Soru + şık,Irrelevant,Irrelevant,0
+31772,Soru + şık,Irrelevant,WNB,0
+31772,Soru + şık,WNB,Incomplete,0
+31772,Soru + şık,WNB,Irrelevant,249
+31772,Soru + şık,WNB,WNB,0
+31772,Yalnızca açıklama,Incomplete,Incomplete,0
+31772,Yalnızca açıklama,Incomplete,Irrelevant,1294
+31772,Yalnızca açıklama,Incomplete,WNB,10
+31772,Yalnızca açıklama,Irrelevant,Incomplete,0
+31772,Yalnızca açıklama,Irrelevant,Irrelevant,0
+31772,Yalnızca açıklama,Irrelevant,WNB,0
+31772,Yalnızca açıklama,WNB,Incomplete,0
+31772,Yalnızca açıklama,WNB,Irrelevant,245
+31772,Yalnızca açıklama,WNB,WNB,4
+31772,Soru + şık + açıklama,Incomplete,Incomplete,0
+31772,Soru + şık + açıklama,Incomplete,Irrelevant,1277
+31772,Soru + şık + açıklama,Incomplete,WNB,27
+31772,Soru + şık + açıklama,Irrelevant,Incomplete,0
+31772,Soru + şık + açıklama,Irrelevant,Irrelevant,0
+31772,Soru + şık + açıklama,Irrelevant,WNB,0
+31772,Soru + şık + açıklama,WNB,Incomplete,0
+31772,Soru + şık + açıklama,WNB,Irrelevant,240
+31772,Soru + şık + açıklama,WNB,WNB,9
+31777,Yalnızca soru,Incomplete,Incomplete,74
+31777,Yalnızca soru,Incomplete,Irrelevant,0
+31777,Yalnızca soru,Incomplete,WNB,0
+31777,Yalnızca soru,Irrelevant,Incomplete,41
+31777,Yalnızca soru,Irrelevant,Irrelevant,0
+31777,Yalnızca soru,Irrelevant,WNB,0
+31777,Yalnızca soru,WNB,Incomplete,0
+31777,Yalnızca soru,WNB,Irrelevant,0
+31777,Yalnızca soru,WNB,WNB,0
+31777,Soru + şık,Incomplete,Incomplete,74
+31777,Soru + şık,Incomplete,Irrelevant,0
+31777,Soru + şık,Incomplete,WNB,0
+31777,Soru + şık,Irrelevant,Incomplete,41
+31777,Soru + şık,Irrelevant,Irrelevant,0
+31777,Soru + şık,Irrelevant,WNB,0
+31777,Soru + şık,WNB,Incomplete,0
+31777,Soru + şık,WNB,Irrelevant,0
+31777,Soru + şık,WNB,WNB,0
+31777,Yalnızca açıklama,Incomplete,Incomplete,30
+31777,Yalnızca açıklama,Incomplete,Irrelevant,44
+31777,Yalnızca açıklama,Incomplete,WNB,0
+31777,Yalnızca açıklama,Irrelevant,Incomplete,3
+31777,Yalnızca açıklama,Irrelevant,Irrelevant,34
+31777,Yalnızca açıklama,Irrelevant,WNB,4
+31777,Yalnızca açıklama,WNB,Incomplete,0
+31777,Yalnızca açıklama,WNB,Irrelevant,0
+31777,Yalnızca açıklama,WNB,WNB,0
+31777,Soru + şık + açıklama,Incomplete,Incomplete,68
+31777,Soru + şık + açıklama,Incomplete,Irrelevant,6
+31777,Soru + şık + açıklama,Incomplete,WNB,0
+31777,Soru + şık + açıklama,Irrelevant,Incomplete,29
+31777,Soru + şık + açıklama,Irrelevant,Irrelevant,8
+31777,Soru + şık + açıklama,Irrelevant,WNB,4
+31777,Soru + şık + açıklama,WNB,Incomplete,0
+31777,Soru + şık + açıklama,WNB,Irrelevant,0
+31777,Soru + şık + açıklama,WNB,WNB,0
+31778,Yalnızca soru,Incomplete,Incomplete,0
+31778,Yalnızca soru,Incomplete,Irrelevant,0
+31778,Yalnızca soru,Incomplete,WNB,0
+31778,Yalnızca soru,Irrelevant,Incomplete,447
+31778,Yalnızca soru,Irrelevant,Irrelevant,0
+31778,Yalnızca soru,Irrelevant,WNB,0
+31778,Yalnızca soru,WNB,Incomplete,37
+31778,Yalnızca soru,WNB,Irrelevant,0
+31778,Yalnızca soru,WNB,WNB,0
+31778,Soru + şık,Incomplete,Incomplete,0
+31778,Soru + şık,Incomplete,Irrelevant,0
+31778,Soru + şık,Incomplete,WNB,0
+31778,Soru + şık,Irrelevant,Incomplete,447
+31778,Soru + şık,Irrelevant,Irrelevant,0
+31778,Soru + şık,Irrelevant,WNB,0
+31778,Soru + şık,WNB,Incomplete,37
+31778,Soru + şık,WNB,Irrelevant,0
+31778,Soru + şık,WNB,WNB,0
+31778,Yalnızca açıklama,Incomplete,Incomplete,0
+31778,Yalnızca açıklama,Incomplete,Irrelevant,0
+31778,Yalnızca açıklama,Incomplete,WNB,0
+31778,Yalnızca açıklama,Irrelevant,Incomplete,254
+31778,Yalnızca açıklama,Irrelevant,Irrelevant,166
+31778,Yalnızca açıklama,Irrelevant,WNB,27
+31778,Yalnızca açıklama,WNB,Incomplete,23
+31778,Yalnızca açıklama,WNB,Irrelevant,0
+31778,Yalnızca açıklama,WNB,WNB,14
+31778,Soru + şık + açıklama,Incomplete,Incomplete,0
+31778,Soru + şık + açıklama,Incomplete,Irrelevant,0
+31778,Soru + şık + açıklama,Incomplete,WNB,0
+31778,Soru + şık + açıklama,Irrelevant,Incomplete,372
+31778,Soru + şık + açıklama,Irrelevant,Irrelevant,41
+31778,Soru + şık + açıklama,Irrelevant,WNB,34
+31778,Soru + şık + açıklama,WNB,Incomplete,31
+31778,Soru + şık + açıklama,WNB,Irrelevant,0
+31778,Soru + şık + açıklama,WNB,WNB,6
