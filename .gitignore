@@ -2,8 +2,9 @@
 data/raw/*
 !data/raw/.gitkeep
 
-# Model dosyaları (büyük)
+# Model dosyaları (büyük); Streamlit uygulamasının modeli hariç
 *.joblib
+!app/model/model.joblib
 *.pt
 *.bin
 *.safetensors

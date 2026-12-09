@@ -1,0 +1,221 @@
+[
+ {
+  "id": 31772,
+  "metin": "What fraction of the shape is not shaded? Give your answer in its simplest form. [Image: A triangle split into 9 equal smaller triangles. 6 of them are shaded.]",
+  "siklar": [
+   "\\( \\frac{1}{3} \\)",
+   "\\( \\frac{3}{6} \\)",
+   "\\( \\frac{3}{8} \\)",
+   "\\( \\frac{3}{9} \\)"
+  ],
+  "yanilgilar": [
+   "Incomplete",
+   "WNB"
+  ]
+ },
+ {
+  "id": 31774,
+  "metin": "Calculate \\( \\frac{1}{2} \\div 6 \\)",
+  "siklar": [
+   "\\( 3 \\)",
+   "\\( \\frac{1}{12} \\)",
+   "\\( \\frac{1}{3} \\)",
+   "\\( \\frac{6}{2} \\)"
+  ],
+  "yanilgilar": [
+   "FlipChange",
+   "Mult",
+   "SwapDividend"
+  ]
+ },
+ {
+  "id": 31777,
+  "metin": "A box contains \\( 120 \\) counters. The counters are red or blue. \\( \\frac{3}{5} \\) of the counters are red.\nHow many red counters are there?",
+  "siklar": [
+   "\\( 24 \\)",
+   "\\( 48 \\)",
+   "\\( 60 \\)",
+   "\\( 72 \\)"
+  ],
+  "yanilgilar": [
+   "Incomplete",
+   "Irrelevant",
+   "Wrong_Fraction"
+  ]
+ },
+ {
+  "id": 31778,
+  "metin": "\\( \\frac{A}{10}=\\frac{9}{15} \\) What is the value of \\( A \\) ?",
+  "siklar": [
+   "\\( 3 \\)",
+   "\\( 4 \\)",
+   "\\( 6 \\)",
+   "\\( 9 \\)"
+  ],
+  "yanilgilar": [
+   "Additive",
+   "Irrelevant",
+   "WNB"
+  ]
+ },
+ {
+  "id": 32829,
+  "metin": "\\( 2 y=24 \\) What is the value of \\( y \\) ?",
+  "siklar": [
+   "\\( 12 \\)",
+   "\\( 22 \\)",
+   "\\( 4 \\)",
+   "\\( 48 \\)"
+  ],
+  "yanilgilar": [
+   "Adding_terms",
+   "Inverse_operation",
+   "Not_variable"
+  ]
+ },
+ {
+  "id": 32833,
+  "metin": "Calculate \\( \\frac{2}{3} \\times 5 \\)",
+  "siklar": [
+   "\\( 3 \\frac{1}{3} \\)",
+   "\\( 5 \\frac{2}{3} \\)",
+   "\\( \\frac{10}{15} \\)",
+   "\\( \\frac{2}{15} \\)"
+  ],
+  "yanilgilar": [
+   "Duplication",
+   "Inversion",
+   "Wrong_Operation"
+  ]
+ },
+ {
+  "id": 32835,
+  "metin": "Which number is the greatest?",
+  "siklar": [
+   "\\( 6 \\)",
+   "\\( 6.0001 \\)",
+   "\\( 6.079 \\)",
+   "\\( 6.2 \\)"
+  ],
+  "yanilgilar": [
+   "Ignores_zeroes",
+   "Longer_is_bigger",
+   "Shorter_is_bigger",
+   "Whole_numbers_larger"
+  ]
+ },
+ {
+  "id": 33471,
+  "metin": "A bag contains \\( 24 \\) yellow and green balls. \\( \\frac{3}{8} \\) of the balls are yellow. How many of the balls are green?",
+  "siklar": [
+   "\\( 15 \\)",
+   "\\( 3 \\)",
+   "\\( 8 \\)",
+   "\\( 9 \\)"
+  ],
+  "yanilgilar": [
+   "Incomplete",
+   "Wrong_fraction"
+  ]
+ },
+ {
+  "id": 33472,
+  "metin": "\\( \\frac{1}{3}+\\frac{2}{5}= \\)",
+  "siklar": [
+   "\\( \\frac{11}{15} \\)",
+   "\\( \\frac{11}{30} \\)",
+   "\\( \\frac{3}{15} \\)",
+   "\\( \\frac{3}{8} \\)"
+  ],
+  "yanilgilar": [
+   "Adding_across",
+   "Denominator-only_change",
+   "Incorrect_equivalent_fraction_addition"
+  ]
+ },
+ {
+  "id": 33474,
+  "metin": "Sally has \\( \\frac{2}{3} \\) of a whole cake in the fridge. Robert eats \\( \\frac{1}{3} \\) of this piece. What fraction of the whole cake has Robert eaten?\nChoose the number sentence that would solve the word problem.",
+  "siklar": [
+   "\\( \\frac{1}{3} \\times \\frac{2}{3} \\)",
+   "\\( \\frac{1}{3}+\\frac{2}{3} \\)",
+   "\\( \\frac{2}{3} \\div \\frac{1}{3} \\)",
+   "\\( \\frac{2}{3}-\\frac{1}{3} \\)"
+  ],
+  "yanilgilar": [
+   "Division",
+   "Subtraction"
+  ]
+ },
+ {
+  "id": 76870,
+  "metin": "This is part of a regular polygon. How many sides does it have? [Image: A diagram showing an obtuse angle labelled 144 degrees]",
+  "siklar": [
+   "Not enough information",
+   "\\( 10 \\)",
+   "\\( 5 \\)",
+   "\\( 6 \\)"
+  ],
+  "yanilgilar": [
+   "Definition",
+   "Interior",
+   "Unknowable"
+  ]
+ },
+ {
+  "id": 89443,
+  "metin": "What number belongs in the box?\n\\(\n(-8)-(-5)=\n\\square\\)",
+  "siklar": [
+   "\\( -13 \\)",
+   "\\( -3 \\)",
+   "\\( 13 \\)",
+   "\\( 3 \\)"
+  ],
+  "yanilgilar": [
+   "Positive",
+   "Tacking"
+  ]
+ },
+ {
+  "id": 91695,
+  "metin": "Dots have been arranged in these patterns: [Image: Pattern 1 consists of 6 dots, Pattern 2 consists of 10 dots, Pattern 3 consists of 14 dots and Pattern 4 consists of 18 dots] How many dots would there be in Pattern \\( 6 \\) ?",
+  "siklar": [
+   "\\( 20 \\)",
+   "\\( 22 \\)",
+   "\\( 26 \\)",
+   "\\( 36 \\)"
+  ],
+  "yanilgilar": [
+   "Firstterm",
+   "Wrong_term"
+  ]
+ },
+ {
+  "id": 104665,
+  "metin": "It takes \\( 3 \\) people a total of \\( 192 \\) hours to build a wall.\n\nHow long would it take if \\( 12 \\) people built the same wall?",
+  "siklar": [
+   "\\( 192 \\) hours",
+   "\\( 48 \\) hours",
+   "\\( 64 \\) hours",
+   "\\( 768 \\) hours"
+  ],
+  "yanilgilar": [
+   "Base_rate",
+   "Multiplying_by_4"
+  ]
+ },
+ {
+  "id": 109465,
+  "metin": "The probability of an event occurring is \\( 0.9 \\).\n\nWhich of the following most accurately describes the likelihood of the event occurring?",
+  "siklar": [
+   "Certain",
+   "Impossible",
+   "Likely",
+   "Unlikely"
+  ],
+  "yanilgilar": [
+   "Certainty",
+   "Scale"
+  ]
+ }
+]
